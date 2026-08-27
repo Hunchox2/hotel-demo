@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            background-color: blue;
+            width: 60px;
+            height: 60px;
+        }
+        .flex{
+            display: flex;
+            gap: 5px;
+            border: 1px solid;
+            padding: 10px;
+            width: 200px;
+        }
+        .grid{
+            border: 1px solid;
+            padding: 10px;
+            width: 200px;
+            display: grid;
+            gap: 5px;
+            overflow: hidden;
+        }
+        .col {
+            grid-template-columns: 1fr 1fr;
+            width: 300px;
+        }
+        .auto{
+            grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div class="flex">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+    <br>
+    <div class="grid col">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+    <br>
+    <div class="grid auto">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+   
+</body>
+</html>

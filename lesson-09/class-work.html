@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html{
+            scroll-behavior: smooth;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        section {
+            padding: 50px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 1.8rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .site-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: linear-gradient(90deg,
+                    #ff4b2b,
+                    #ff416c,
+                    #c33764,
+                    #8e44ad,
+                    #3498db);
+            color: #fff;
+            padding: 30px 8%;
+            font-size: 1.1rem;
+
+        }
+
+        .nav-list {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+
+        .nav-list a {
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 1.1rem;
+        }
+
+        .hero {
+            position: relative;
+            background: url(image/087e571f-6369-46e1-99d7-80272217db53.png) center/cover no-repeat;
+            height: 60vh;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin-bottom: 5%;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.3);
+            z-index: 1;
+        }
+
+        .hero-content {
+            display: flex;
+            position: relative;
+            z-index: 2;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+        }
+        .hero-content p {
+            font-size: 1.5rem;
+        }
+
+        .btn {
+            background-color: dodgerblue;
+            color: white;
+            font-size: 1.1rem;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            text-decoration: none;
+         transition: 0.5s ease;
+        }
+        .btn:hover {
+        background-position: right;
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(52, 152, 219, 0.5);
+        }
+
+        .cards {
+            display: flex;
+            gap: 35px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 300px;
+            flex: 0 0 300px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            display: block;
+        }
+        .card-foot {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px;
+        }
+        .card-foot button {
+            background-color: crimson;
+            border: none;
+            color: #fff;
+            padding: 10px 15px;
+            border-radius: 5px;
+            background: linear-gradient(90deg,
+                    #ff4b2b,
+                    #ff416c,
+                    #c33764,
+                    #8e44ad,
+                    #3498db);
+            color: #fff;
+        }
+        .back-to-top{
+            position: fixed;
+            right: 30px;
+            bottom: 30px;
+            width: 55px;
+            height: 55px;
+            background: #2563eb;
+            color: white;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            text-decoration: none;
+            font-size: 24px;
+            overflow: hidden;
+        }
+        .back-to-top:after{
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.6);
+            width: 100%;
+            height: 100%;
+            transform: scale(0);
+        }
+        .back-to-top:active::after{
+            animation: ripple 0.5s ease-out;
+        }
+        @keyframes ripple {
+            to { transform: scale(3); opacity: 0;}
+        }
+
+    </style>
+</head>
+
+<body id="top">
+    <header class="site-header">
+        <div>Nexora</div>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Your Vision, Our Solution</h1>
+            <p>Where imagination meets reality</p>
+            <a href="" class="btn">Begin</a>
+        </div>
+    </section>
+
+    <h2 class="section-title">SERVICES</h2>
+    <section class="cards" id="services">
+        <div class="card">
+            <img src="image/omolog.png" alt="">
+            <div class="card-foot">
+                <button>Create</button>
+                <p class="price" title="price of this">$1/Session</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="image/omolog.png" alt="">
+            <div class="card-foot">
+                <button>Create</button>
+                <p class="price">$1/Session</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="image/omolog.png" alt="">
+            <div class="card-foot">
+                <button>Create</button>
+                <p class="price">$1/Session</p>
+            </div>
+        </div>
+    </section>
+    <a href="#top" class="back-to-top">&uarr;</a>
+</body>
+
+</html>

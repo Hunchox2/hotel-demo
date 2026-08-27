@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background-color: aliceblue;
+        }
+        form {
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 400px;
+            border: 1px solid;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px;
+        }
+        label {
+            font-weight: bold;
+        }
+        .field {
+            display: flex;
+            gap: 3px;
+        }
+        .field:not(:nth-child(7)) {
+            flex-direction: column;
+        }
+        input {
+            padding: 8px;
+            font-size: 16px;
+        }
+        .gender-input {
+            display: flex;
+            gap: 25px;
+        }
+        .gender-input .gender {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+        button {
+            background-color: dodgerblue;
+            color: white;
+            font-size: 18px;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <form action="">
+        <div class="field">
+            <label for="name">Name</label>
+            <input type="text" name="name" minlength="3">
+        </div>
+        
+        <div class="field">
+            <label for="password">Password</label>
+            <input type="password" name="password" minlength="4" maxlength="6">
+        </div>
+        
+        <div b
+            <label for="date">Date of Birth</label>
+            <input type="date" name="date">
+        </div>
+        
+        <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" name="phone">
+        </div>
+        
+        <div class="field">
+            <label for="gender">Gender</label>
+            <div class="gender-input">
+                <div class="gender"><input type="radio" name="gender">Male</div>
+                <div class="gender"><input type="radio" name="gender">Female</div>
+            </div>
+        </div>
+
+        <div class="field">
+            <label for="exp">Years of experience</label>
+            <input type="number" min="3" max="6">
+        </div>
+        
+        <div class="field">
+            <input type="checkbox" name="agree">
+            <label for="agree">Agree to terms and conditions</label>
+        </div>
+        
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

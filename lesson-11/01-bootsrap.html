@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Intro</title>
+    <link rel="stylesheet" href="../bootstrap/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-success bg-success">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">MyBrand</a>
+          <button
+            class="navbar-toggler"
+            data-bs-toggle="collapse"
+            data-bs-target="#navMenu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    <br><br>
+
+    <table class="table table-striped-columns table-success table-hover">
+        <thead>
+            <tr class="table-warning">
+                <th>S/N</th>
+                <th>Name</th>
+                <th>Age</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="table-active">1</td>
+                <td>Victory</td>
+                <td>15</td>
+            </tr>
+            <tr class="table-active">
+                <td>1</td>
+                <td>Victory</td>
+                <td>15</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Victory</td>
+                <td class="table-danger">15</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br><br>
+
+    <button class="btn btn-outline-warning">Primary Button</button>
+    
+    <br><br>
+
+    <div class="card" style="width: 18rem; overflow: hidden;">
+        <img src="../lesson-09/image/omolog.png">
+        <div class="card-body">
+            <h5 class="card-title">Card Title</h5>
+            <p class="card-text">Some text.</p>
+        </div>
+    </div>
+    <br><br>
+    <div class="container my-5" style="max-width: 500px;">
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Name</label>
+                <input type="text" class="form-control" required>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="text" class="form-control" required>
+            </div>
+            <button type="submit" class=" btn btn-primary">Send</button>
+        </form>
+
+    </div>
+
+    
+
+    <script src="../bootstrap/bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+</body>
+
+</html>

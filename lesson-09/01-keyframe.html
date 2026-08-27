@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .pulse{
+            height: 60px;
+            width: 60px;
+            background-color: blue;
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+            position: absolute;
+            bottom:20px ;
+            right: 20px;
+        }
+        @keyframes pulse {
+            0%{ transform: scale(1); }
+            50%{transform: scale(1.1); }
+            100%{transform: scale(1); }
+        }
+        .ripple{
+            border: none;
+            height: 60px;
+            width: 60px;
+            background-color: blue;
+            border-radius: 50%;
+            margin-top: 20px;
+            position: relative;
+            overflow: hidden;
+           
+        }
+        .ripple:after{
+            content: '';
+            position: absolute;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.6);
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transform: translate(-50%, -50%) scale(0);
+        }
+        .ripple:active::after{
+            animation: ripple 0.5s ease-out;
+        }
+        @keyframes ripple {
+            form{ transform: translate(-50%, -50%) scale(0); opacity: 1;}
+            to { transform: translate(-50%, -50%) scale(3); opacity: 0;}
+        }
+    </style>
+</head>
+<body>
+    <div class="pulse"></div>
+    <button class="ripple"></button>
+</body>
+</html>

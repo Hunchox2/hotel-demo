@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        section {
+            padding: 50px;
+        }
+
+        .site-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #000;
+            /* background: linear-gradient(to right, red,blue,transparent); */
+            color: #fff;
+            padding: 30px 8%;
+            font-size: 1.1rem;
+
+        }
+
+        .nav-list {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+        }
+
+        .nav-list a {
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 1.1rem;
+        }
+
+        .hero {
+            background:
+                linear-gradient(to right,
+                    rgba(255, 255, 255, 0.9) 0%,
+                    rgba(255, 255, 255, 0.5) 50%,
+                    rgba(255, 255, 255, 0.1) 100%),
+                url("images/wavy_line_pattern_in_dark_background.jpg") center/cover no-repeat;
+            height: 60vh;
+            color: #000;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-size: 25px;
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 25px;
+        }
+
+        a{
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .btn {
+            background-color: dodgerblue;
+            color: white;
+            font-size: 1rem;
+            padding: 18px 30px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            flex: 0 0 auto;
+            letter-spacing: 0.02rem;
+            transition: all 0.9s ease, 
+        }
+        .btn:hover{
+            background-color:blue ;
+            transform: translateY(-2px);
+        }
+        .btn:focus{
+            outline: 2px solid #93c5fd;
+        }
+        .cards {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 300px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+            padding-bottom: 1rem;
+        }
+
+        .card img {
+            width: 100%;
+            display: block;
+            gap: 20px;
+        }
+
+        .card h3,
+        .card p,
+        .card .price {
+            padding: 0 1rem;
+            font-size: 1.1rem;
+            text-align: center;
+        }
+        .site-footer{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px 8%;
+            background-color: #111;
+            color: white;
+        }
+        .form{
+            display: flex;
+            justify-content: center;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            width: 350px;
+            justify-content: center;
+        }
+        input, button{
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+        }
+        input{
+            border: 1px solid #ccc;
+        }
+        button{
+            background-color: blue;
+            color: white;
+            font-size: 18px;
+        }
+        input:focus{
+            outline: 1px solid blue;
+        }
+        input:invalid{
+            border-color: red;
+            outline: none;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div>MyBrand</div>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="about">About</a></li>
+                <li><a href="contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+    <section class="hero" id="Home">
+        <div class="hero-content">
+            <h1>Build Something Great</h1>
+            <p>We Help You Launch Faster</p>
+            <a href="" class="btn">Get Started</a>
+        </div>
+    </section>
+
+    <section class="cards" id="About">
+        <div class="card">
+            <img src="images/images (1).jpg" alt="">
+            <p>Spacious Room With City View</p>
+            <p class="price">25000/night</p>
+        </div>
+        <div class="card">
+            <img src="images/images (1).jpg" alt="">
+            <p>Spacious Room With City View</p>
+            <p class="price">25000/night</p>
+        </div>
+        <div class="card">
+            <img src="images/images (1).jpg" alt="">
+            <p>Spacious Room With City View</p>
+            <p class="price">25000/night</p>
+        </div>
+    </section>
+    <section class="form" id="Contact">
+        <form action="">
+            <input type="text" minlength="5">
+            <button type="submit">submit</button>
+        </form>
+    </section>
+    <footer class="site-footer">
+        <a href="#">Facebook</a>
+    <p>&copy;2026 MyBrand. All right reserved.</p>
+    </footer>
+</body>
+
+</html>

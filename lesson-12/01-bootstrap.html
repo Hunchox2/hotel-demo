@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Bootstrap</title>
+    <link rel="stylesheet" href="../bootstrap/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+</head>
+
+<body>
+
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="../lesson-09/image/087e571f-6369-46e1-99d7-80272217db53.png" class="d-block w-100" />
+            </div>
+            <div class="carousel-item">
+                <img src="../lesson-09/image/omolog.png" class="d-block w-100" />
+            </div>
+        </div>
+        <button class="carousel-control-prev" data-bs-target="#carouselExample" data-bs-slide="prev">
+            ‹
+        </button>
+        <button class="carousel-control-next" data-bs-target="#carouselExample" data-bs-slide="next">
+            ›
+        </button>
+    </div>
+
+
+    <a href="" title="click here to Login">Login</a>
+
+    <br><br>
+
+    <button class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="right" title="tooltip on right">
+        Tooltip on Right
+    </button>
+    <button class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="Left" title="tooltip on Left">
+        Tooltip on Left
+    </button>
+    <button class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="Bottom" title="tooltip on Bottom">
+        Tooltip on Bottom
+    </button>
+    <button class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="Top" title="tooltip on Top">
+        Tooltip on Top
+    </button>
+    <br><br>
+    <div class="dropdown">
+        <button class="btn btn-primary dropdown-toggle" data-bs-toggle="dropdown">
+            Optons
+        </button>
+        <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Profile</a></li>
+            <li><a class="dropdown-item" href="#">Logout</a></li>
+        </ul>
+    </div>
+    <br><br>
+    <button class="btn btn-info" data-bs-toggle="collapse" data-bs-target="#details">
+        Toggle details
+    </button>
+    <div id="details" class="collapse">
+        <p class="mt-2">Hidden details revealed here.</p>
+    </div>
+    <br><br>
+    <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#confirmModal">
+        Delete
+    </button>
+    <div class="modal fade" id="confirmModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Confirm</h5>
+                </div>
+                <div class="modal-body">Are you sure?</div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">
+                        Cancel
+                    </button>
+                    <button class="btn btn-danger">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <script src="../bootstrap/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document
+            .querySelectorAll('[data-bs-toggle="tooltip"]')
+            .forEach((el) => new bootstrap.Tooltip(el));
+    </script>
+
+</body>
+
+</html>
