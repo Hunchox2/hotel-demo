@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Royal Haven Hotel</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVIGATION ================= -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span>♛</span>
+                <h2>ROYAL HAVEN</h2>
+                <small>HOTEL</small>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#rooms">Rooms</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-btn">Book Now</a>
+        </nav>
+    </header>
+
+
+    <!-- ================= CONTAINER 1: HERO ================= -->
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-title">WELCOME TO ROYAL HAVEN</p>
+
+            <h1>
+                Experience Luxury
+                <br>
+                Like Never Before
+            </h1>
+
+            <p>
+                Discover comfort, elegance and exceptional
+                hospitality at Royal Haven Hotel.
+            </p>
+
+            <a href="#contact" class="main-btn">
+                Book Your Stay
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTAINER 2: ROOMS ================= -->
+    <section id="rooms" class="rooms-section">
+
+        <div class="section-heading">
+            <p>OUR ROOMS</p>
+            <h2>Choose Your Perfect Room</h2>
+            <div class="line"></div>
+        </div>
+
+        <div class="rooms-container">
+
+            <!-- Room 1 -->
+            <div class="room-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=80"
+                    alt="Deluxe Hotel Room"
+                >
+
+                <div class="room-info">
+
+                    <h3>Deluxe Room</h3>
+
+                    <h4>$120 <span>/ night</span></h4>
+
+                    <p>
+                        A spacious and elegant room with
+                        modern amenities and a beautiful view.
+                    </p>
+
+                    <a href="#contact" class="room-btn">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Room 2 -->
+            <div class="room-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=80"
+                    alt="Executive Hotel Suite"
+                >
+
+                <div class="room-info">
+
+                    <h3>Executive Suite</h3>
+
+                    <h4>$200 <span>/ night</span></h4>
+
+                    <p>
+                        A luxurious suite with a separate
+                        living area, perfect for business travelers.
+                    </p>
+
+                    <a href="#contact" class="room-btn">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Room 3 -->
+            <div class="room-card">
+
+                <img
+                    src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=900&q=80"
+                    alt="Premium Hotel Suite"
+                >
+
+                <div class="room-info">
+
+                    <h3>Premium Suite</h3>
+
+                    <h4>$300 <span>/ night</span></h4>
+
+                    <p>
+                        Experience unmatched luxury with
+                        premium facilities and stunning views.
+                    </p>
+
+                    <a href="#contact" class="room-btn">
+                        Book Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= CONTAINER 3: CONTACT ================= -->
+    <section id="contact" class="contact-section">
+
+        <div class="contact-container">
+
+            <!-- Contact Information -->
+            <div class="contact-info">
+
+                <p class="small-title">CONTACT US</p>
+
+                <h2>Book Your Stay Today</h2>
+
+                <div class="line"></div>
+
+                <p>
+                    We are here to make your stay comfortable
+                    and memorable. Contact us for reservations
+                    and enquiries.
+                </p>
+
+                <div class="details">
+                    <p>📞 +234 801 234 5678</p>
+                    <p>✉️ info@royalhavenhotel.com</p>
+                    <p>📍 123 Luxury Street, Lagos, Nigeria</p>
+                </div>
+
+            </div>
+
+
+            <!-- Booking Form -->
+            <div class="booking-form">
+
+                <form>
+
+                    <div class="form-row">
+
+                        <input
+                            type="text"
+                            placeholder="Your Name"
+                            required
+                        >
+
+                        <input
+                            type="email"
+                            placeholder="Your Email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <input
+                            type="date"
+                            required
+                        >
+
+                        <input
+                            type="date"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-row">
+
+                        <select required>
+                            <option value="">Number of Guests</option>
+                            <option>1 Guest</option>
+                            <option>2 Guests</option>
+                            <option>3 Guests</option>
+                            <option>4+ Guests</option>
+                        </select>
+
+                        <select required>
+                            <option value="">Select Room</option>
+                            <option>Deluxe Room</option>
+                            <option>Executive Suite</option>
+                            <option>Premium Suite</option>
+                        </select>
+
+                    </div>
+
+
+                    <button type="submit">
+                        CHECK AVAILABILITY
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+
+        <p>
+            © 2026 Royal Haven Hotel. All Rights Reserved.
+        </p>
+
+        <div>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+        </div>
+
+    </footer>
+
+</body>
+</html>
